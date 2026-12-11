@@ -25,6 +25,7 @@ const sections = [
       { src: 'home-qa-panel-testing.jpg', label: 'Inspection & Testing', alt: 'Technician testing a panel with a multimeter' },
       { src: 'infra-final-packing.jpg', label: 'Final Packing & Dispatch', alt: 'Finished panels wrapped and crated in the packing area' },
     ],
+    eyebrow: 'End-to-End Panel Production',
     title: 'Dedicated Manufacturing Section',
     description: 'Every panel follows the same nine-step sequence: sheet metal punching, bending, welding and powder coating, then switchgear assembly, busbar work, wiring, testing and final packing.',
     // just the process names, laid out in two columns
@@ -44,6 +45,7 @@ const sections = [
   {
     icon: 'LayoutGrid' as const,
     image: 'infra-panel-assembly.jpg',
+    eyebrow: 'Switchgear & Control Panel Assembly',
     title: 'Electrical Panel Assembly Area',
     description: 'Component mounting, busbar installation and wiring across the full panel range.',
     highlights: ['Busbar manufacturing & installation for every panel rating', 'Dedicated component mounting stations for each build', 'Panel wiring benches laid out for neat, traceable wiring'],
@@ -51,9 +53,10 @@ const sections = [
   {
     icon: 'Cog' as const,
     // the presses are photographed portrait, so the two front views sit side by side
-    // in a 3:2 frame, so each machine shows whole, head to feet
+    // in a 3:2 frame, each scaled so both machines share the same head and foot line
     image: 'infra-power-press-front.jpg',
     aspect: 'aspect-[3/2]',
+    eyebrow: 'Precision Metal Stamping',
     title: 'Advanced Power Press Section',
     description: 'Our advanced, high-quality power press machinery ensures precision, consistency and superior manufacturing standards.',
     highlights: ['C-frame power presses (DNX-35 and DNX-45) with dedicated control panels', 'Precise, repeatable pressing for consistent parts in every batch', 'Safety light curtains guarding the press tool area'],
@@ -61,6 +64,7 @@ const sections = [
   {
     icon: 'Flame' as const,
     image: 'infra-soldering-brazing.jpg',
+    eyebrow: 'Precision Joining & Brazing',
     title: 'Soldering & Brazing Section',
     description: 'Precision soldering and silver brazing for capacitor parts and electrical joints.',
     highlights: ['Precision soldering stations with trained operators', 'Silver brazing for strong, low-resistance high-current joints', 'Capacitor component assembly for production orders'],
@@ -68,6 +72,7 @@ const sections = [
   {
     icon: 'SearchCheck' as const,
     image: 'facility-quality-inspection-height-gauge.jpg',
+    eyebrow: 'Quality Assurance & Testing',
     title: 'Quality Inspection Area',
     description: 'Dimensional checks, electrical testing and documentation before dispatch clearance.',
     highlights: ['Dimensional & visual inspection against approved drawings', 'Electrical testing rigs to check every panel before dispatch', 'Inspection documentation & traceability for every order'],
@@ -75,6 +80,7 @@ const sections = [
   {
     icon: 'PackageCheck' as const,
     image: 'facility-packing-dispatch-loading.jpg',
+    eyebrow: 'Logistics & Delivery',
     title: 'Packing & Dispatch Department',
     description: 'Protective packing and dispatch coordination for safe, on-time delivery.',
     highlights: ['Protective crating & packing to prevent transit damage', 'Dispatch scheduling & coordination with your site team', 'Complete logistics documentation sent with each consignment'],
@@ -150,7 +156,7 @@ const sections = [
             )}
           </div>
           <div class:list={[!imageFirst && 'lg:order-1']}>
-            <p class:list={['eyebrow mb-3', dark && 'text-amber-500']}>Section 0{i + 1}</p>
+            <p class:list={['eyebrow mb-3', dark && 'text-amber-500']}>{s.eyebrow}</p>
             <div class:list={['size-11 rounded-md flex items-center justify-center mb-4', dark ? 'bg-white/10' : 'bg-amber-100']}>
               <Icon class:list={['size-5', dark ? 'text-amber-500' : 'text-amber-600']} />
             </div>
