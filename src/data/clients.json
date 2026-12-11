@@ -13,8 +13,7 @@
     { "name": "Mahindra & Mahindra Ltd.", "file": "client-logo-mahindra.png" },
     { "name": "Siemens", "file": "client-logo-siemens.png" },
     { "name": "Vertiv", "file": "client-logo-vertiv.png" },
-    { "name": "Innova Rubber Pvt. Ltd.", "file": "client-logo-innova-rubbers.png" },
-    { "name": "TDK India Pvt. Ltd.", "file": "client-logo-tdk.png" }
+    { "name": "Innova Rubber Pvt. Ltd.", "file": "client-logo-innova-rubbers.png" }
   ],
   "registeredVendorOf": [
     "Vishay Components India Pvt. Ltd.",
